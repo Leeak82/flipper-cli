@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flipper-cli"
+dynamic = ["version"]
+description = "Command-line control for the Flipper Zero, built for Termux"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+dependencies = ["pyflipper>=0.22"]
+
+[tool.setuptools.dynamic]
+version = {attr = "flipper_cli.__version__"}
+
+[project.scripts]
+flipper = "flipper_cli.cli:entry_point"
+
+[tool.setuptools.packages.find]
+include = ["flipper_cli*"]
