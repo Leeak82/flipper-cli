@@ -2,7 +2,7 @@
 
 Control a Flipper Zero from an Android terminal, or use the offline CAN log decoder and OBD-II calculator on their own. Run `flipper` to open the numbered menu.
 
-<a href="docs/images/termux-menu.png"><img src="docs/images/termux-menu.png" width="320" alt="Flipper CLI v0.3.1 in Termux with the device disconnected and offline CAN tools available"></a>
+<a href="docs/images/termux-menu.webp"><img src="docs/images/termux-menu.webp" width="320" alt="Flipper CLI v0.3.1 in Termux with the device disconnected and offline CAN tools available"></a>
 
 ## Install in Termux
 
