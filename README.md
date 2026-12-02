@@ -229,6 +229,10 @@ python -m unittest discover -s tests
 
 The suite covers the menu, command parsing, offline CAN decoding and device commands using a simulated Flipper. Two connection-error tests require pyFlipper and exercise a closed WebSocket port and a missing serial device. Live Android USB bridging, transfers and radio operations require separate testing on hardware.
 
+## Support
+
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/anthonyleebuilds)
+
 ## License
 
 MIT. pyFlipper is MIT (wh00hw). This wrapper is MIT too.
